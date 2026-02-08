@@ -1,0 +1,24 @@
+{
+  "name": "@nohyou/v-trim",
+  "version": "1.1.0",
+  "private": false,
+  "description": "Vue 3 directive for trimming input values on blur (supports input and textarea elements)",
+  "main": "index.js",
+  "module": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "vue3",
+    "directive",
+    "trim",
+    "input",
+    "blur"
+  ],
+  "author": "",
+  "license": "ISC",
+  "peerDependencies": {
+    "vue": "^3.0.0"
+  }
+}
